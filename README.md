@@ -10,9 +10,11 @@
  
 <br>
  
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jayesh-chaudhari.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayeshchaudhari232006)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jayeshnc11work@gmail.com)
+<p>
+  <a href="https://jayesh-chaudhari.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/My-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jayeshchaudhari232006" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jayeshnc11work@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
  
 </div>
  
@@ -69,30 +71,21 @@
 - 🏅 **Finalist** (Top 50 of 172 teams), HACKANOVA 2026 as team leader
  
 ---
- 
-<!-- ## 📊 GitHub Stats
+ <!-- 
+## 📊 GitHub Stats
  
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Jay232006&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jay232006&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
- 
---- -->
+  -->
+---
  
 ## 🎓 Education
  
 **B.E. in Computer Science & Engineering**, Bharati Vidyapeeth College of Engineering, Navi Mumbai (2024 – 2028)
  
 ---
- 
-## 📫 Let's Connect
- 
-<p align="center">
-  <a href="https://jayesh-chaudhari.vercel.app"><img src="https://img.shields.io/badge/Portfolio-jayesh--chaudhari.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/jayeshchaudhari232006"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:jayeshnc11work@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Jay232006"><img src="https://img.shields.io/badge/GitHub-Jay232006-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
  
 <p align="center"><i>Thanks for visiting!</i></p>
  
